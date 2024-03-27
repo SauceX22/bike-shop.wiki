@@ -20,7 +20,7 @@ Before deploying the React Bike Rentals application to production, it's essentia
 
 Deploying on Vercel offers a streamlined process for Next.js applications:
 
-- Follow the [official Vercel guide for deploying Next.js applications](https://vercel.com/guides/deploying-nextjs-with-vercel) to connect your GitHub repository and set up your project on Vercel.
+- Follow the [official Vercel guide for deploying Next.js applications](https://vercel.com/docs/frameworks/nextjs) to connect your GitHub repository and set up your project on Vercel.
 - Configure environment variables in Vercel’s project settings to match those required by your application, including the `DATABASE_URL` from Railway.
 
 ### Railway for PostgreSQL
