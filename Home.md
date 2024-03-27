@@ -30,7 +30,7 @@ Welcome to the official wiki for React Bike Rentals, a dynamic web application t
   - Code of Conduct
   - Pull Request Guidelines
 
-# 🚀 Getting Started
+## 🚀 Getting Started
 
 If you're new to the React Bike Rentals project, we recommend starting with the [Getting Started](https://github.com/SauceX22/bike-shop/wiki/Getting-Started) section. This will walk you through the initial setup, including cloning the repository, installing dependencies, and running the application on your local machine.
 
