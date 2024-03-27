@@ -19,7 +19,6 @@ Welcome to the official wiki for React Bike Rentals, a dynamic web application t
 - [**API Documentation**](https://github.com/SauceX22/bike-shop/wiki/API-Documentation)
   - [Endpoints](https://github.com/SauceX22/bike-shop/wiki/API-Documentation#endpoints)
   - [Authentication](https://github.com/SauceX22/bike-shop/wiki/API-Documentation#authentication)
-  - [Error Handling](https://github.com/SauceX22/bike-shop/wiki/API-Documentation#error-handling)
 - [**Environment Variables**](https://github.com/SauceX22/bike-shop/wiki/Environment-Variables)
   - [Server-Side Variables](https://github.com/SauceX22/bike-shop/wiki/Environment-Variables#server-side-variables)
   - [Client-Side Variables](https://github.com/SauceX22/bike-shop/wiki/Environment-Variables#client-side-variables)
