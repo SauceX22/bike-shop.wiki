@@ -17,6 +17,8 @@ With Prisma, we can define our application models in a human-readable schema, au
 
 By utilizing tRPC and Prisma ORM, the React Bike Rentals project benefits from strong typing, simplified data handling, and streamlined development workflows. These technologies are integral to our backend, enabling us to create a powerful and efficient platform for bike rental management.
 
+---
+
 ### Creating New Endpoints
 
 #### Organizing Routers
@@ -100,6 +102,7 @@ When creating endpoints, it's crucial to adhere to best practices to ensure your
 
 - **Error Handling**: Properly handle errors both on the server and client sides. Ensure that your API communicates clear error messages and codes that the frontend can use to inform users about what went wrong.
 
+---
 
 ### Using Endpoints
 
@@ -201,6 +204,8 @@ Our API is structured around several key resources: bikes, reservations, and use
   const { data: users, isLoading, isError } = api.user.getAll.useQuery();
   if (isLoading) return <Spinner />;
   if (isError) return <p>Failed to load users.</p>;
+
+---
 
 ## Authentication
 
