@@ -1,8 +1,0 @@
-- [Home](https://github.com/SauceX22/bike-shop/wiki)
-- [Getting Started](https://github.com/SauceX22/bike-shop/wiki/Getting-Started)
-- [Project Overview](https://github.com/SauceX22/bike-shop/wiki/Project-Overview)
-- [Features & User Guides](https://github.com/SauceX22/bike-shop/wiki/Features-&-User-Guides)
-- [API Documentation](https://github.com/SauceX22/bike-shop/wiki/API-Documentation)
-- [Environment Variables](https://github.com/SauceX22/bike-shop/wiki/Environment-Variables)
-- [Deployment](https://github.com/SauceX22/bike-shop/wiki/Deployment)
-- [Contributing](https://github.com/SauceX22/bike-shop/wiki/Contributing)
