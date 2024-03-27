@@ -1,4 +1,7 @@
-## API Documentation
+# API & Authentication Documentation
+
+## API
+
 ### Introduction to Our Backend Technologies
 
 The React Bike Rentals project leverages two key technologies for its backend architecture: **tRPC** and **Prisma ORM**. These technologies have been chosen for their efficiency, flexibility, and developer-friendly nature, allowing us to build a robust and scalable backend.
@@ -18,6 +21,8 @@ With Prisma, we can define our application models in a human-readable schema, au
 By utilizing tRPC and Prisma ORM, the React Bike Rentals project benefits from strong typing, simplified data handling, and streamlined development workflows. These technologies are integral to our backend, enabling us to create a powerful and efficient platform for bike rental management.
 
 ---
+
+## Endpoints
 
 ### Creating New Endpoints
 
