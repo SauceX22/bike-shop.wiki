@@ -16,7 +16,7 @@ Welcome to the official wiki for React Bike Rentals, a dynamic web application t
 - [**Features & User Guides**](https://github.com/SauceX22/bike-shop/wiki/Features-&-User-Guides)
   - [Manager Functions](https://github.com/SauceX22/bike-shop/wiki/Features-&-User-Guides#for-managers)
   - [User Functions](https://github.com/SauceX22/bike-shop/wiki/Features-&-User-Guides#for-users)
-- [**API Documentation**](https://github.com/SauceX22/bike-shop/wiki/API-Documentation)
+- [**API & Authentication Documentation**](https://github.com/SauceX22/bike-shop/wiki/API-Documentation)
   - [Endpoints](https://github.com/SauceX22/bike-shop/wiki/API-Documentation#endpoints)
   - [Authentication](https://github.com/SauceX22/bike-shop/wiki/API-Documentation#authentication)
 - [**Environment Variables**](https://github.com/SauceX22/bike-shop/wiki/Environment-Variables)
