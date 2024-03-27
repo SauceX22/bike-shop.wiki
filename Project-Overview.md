@@ -1,7 +1,3 @@
-For the Project Overview page of the React Bike Rentals wiki, you'll want to provide a comprehensive view of the project, including its technology stack, architecture, and directory structure. Here's a template that fits within the structure of your existing wiki documentation.
-
----
-
 # Project Overview
 
 Welcome to the Project Overview section of the React Bike Rentals wiki. This page offers an in-depth look at the technical backbone of the project, providing clarity on the technologies used, the architectural decisions made, and how the project is structured. Our goal is to give developers and contributors a solid understanding of the project's foundation to facilitate contributions and further development.
@@ -35,7 +31,3 @@ Understanding the directory structure is crucial for navigating and contributing
 - `styles/`: Contains global CSS files and utilities used throughout the application, leveraging Tailwind CSS.
 - `lib/`: Stores library code and utilities, such as the setup for tRPC and any other integrations.
 - `public/`: Used for static files like images, fonts, and `favicon.ico`.
-
----
-
-This page should serve as a gateway for developers to understand the underlying technologies, architecture, and structure of the React Bike Rentals project. For specific implementation details or further exploration of each technology, refer to the official documentation or resources linked throughout this overview.
